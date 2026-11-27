@@ -11,8 +11,7 @@
 <p align="center">
   <a href="https://rae-ark.horizonarkstudio.workers.dev/"><img alt="Author Site" src="https://img.shields.io/badge/Author%20Site-ARKfolio-2f5c4f?style=flat-square"></a>
   <a href="https://x.com/Rae7866"><img alt="X" src="https://img.shields.io/badge/X-@Rae7866-000000?style=flat-square&logo=x"></a>
-  <a href="#languages"><img alt="languages" src="https://img.shields.io/static/v1?label=Languages&message=Click%20Me&color=990000&style=flat"></a>
-</p>
+  <img src="https://komarev.com/ghpvc/?username=rae-ark&color=0a1c33" />
 
 <p align="center">
   <a href="#about">About</a> •
